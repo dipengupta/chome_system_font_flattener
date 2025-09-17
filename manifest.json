@@ -1,0 +1,24 @@
+{
+    "name": "System Font Flattener (Per-Site)",
+    "description": "Force clean system fonts on selected sites. Optional per-site webfont blocking.",
+    "version": "1.1.0",
+    "manifest_version": 3,
+  
+    "action": {
+      "default_title": "System Font Flattener",
+      "default_popup": "popup.html"
+    },
+  
+    "permissions": [
+      "storage",
+      "scripting",
+      "activeTab",
+      "declarativeNetRequest"
+    ],
+    "host_permissions": ["<all_urls>"],
+  
+    "background": {
+      "service_worker": "background.js"
+    }
+  }
+  
